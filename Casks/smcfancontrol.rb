@@ -1,6 +1,6 @@
 cask "smcfancontrol" do
-  version "2.7.0"
-  sha256 "4feef95081bc8b469ff6e1609cb48f5d1df4342ab542edeb2d6328b88f644d82"
+  version "2.7.1"
+  sha256 "c7ae5836104b77d5f8d306f204aefd6faf03ff234f6ab9443bedaa271a5021e1"
 
   # Existing legacy application package; Cooling CE is not included.
   # v2.7.0 is a separate source-only release. Keep the -ce artifact tag.
